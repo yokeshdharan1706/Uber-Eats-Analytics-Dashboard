@@ -16,15 +16,6 @@ The dashboard enables stakeholders to:
 
 ---
 
-## Project Structure 
----
-ubereats-analytics-dashboard/
-│
-├── data/
-├── dashboard/
-├── images/
-└── README.md
----
 
 ## 📈 Key KPIs
 
